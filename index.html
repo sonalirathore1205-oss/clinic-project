@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medicare Clinic</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="style.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER / NAVBAR ================= -->
+<header>
+<nav class="navbar">
+    <div class="logo">🏥 Medicare Clinic</div>
+    <button onclick="toggleTheme()" class="theme-btn">🌙</button>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointment">Appointment</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-in">
+        <h2>Your Health, Our Priority</h2>
+        <p>Trusted doctors & modern care</p>
+        <a href="#appointment" class="btn">Book Appointment</a>
+    </div>
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about" class="section fade-in">
+    <h2 class="section-title">About Us</h2>
+    <p>
+        Medicare Clinic is a trusted healthcare center committed to providing
+        high-quality medical services with compassion and care.
+    </p>
+    <p>
+        Our mission is to improve the quality of life by offering affordable,
+        reliable, and patient-centered healthcare services.
+    </p>
+</section>
+
+<!-- ================= SERVICES SECTION ================= -->
+<section id="services" class="section fade-in">
+    <h2 class="section-title">Our Services</h2>
+    <div class="service-container">
+        <div class="service-box">❤️ Cardiology</div>
+        <div class="service-box">🦷 Dental Care</div>
+        <div class="service-box">🔬 Diagnostics</div>
+        <div class="service-box">🚑 Emergency Care</div>
+    </div>
+</section>
+
+<!-- ================= DOCTORS SECTION ================= -->
+<section id="doctors" class="section fade-in">
+    <h2 class="section-title">Our Doctors</h2>
+    <div class="doctors-container">
+
+        <div class="doctor-card">
+            <h3><a href="doctor-john.html">Dr. John Smith</a></h3>
+            <p>Cardiologist</p>
+        </div>
+
+        <div class="doctor-card">
+            <h3><a href="doctor-emily.html">Dr. Emily Johnson</a></h3>
+            <p>Dentist</p>
+        </div>
+
+        <div class="doctor-card">
+            <h3><a href="doctor-michael.html">Dr. Michael Brown</a></h3>
+            <p>General Physician</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ==================== TESTIMONIALS ==================== -->
+<section id="testimonials" class="section testimonials">
+    <h2 class="section-title">What Our Patients Say</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-box">
+            <p>“Amazing service and friendly staff! I felt very comfortable throughout.”</p>
+            <h4>- Sarah W.</h4>
+        </div>
+
+        <div class="testimonial-box">
+            <p>“Professional doctors and quick treatment, highly recommended.”</p>
+            <h4>- David M.</h4>
+        </div>
+
+        <div class="testimonial-box">
+            <p>“Best clinic in town! My family trusts them completely.”</p>
+            <h4>- Lisa P.</h4>
+        </div>
+
+    </div>
+</section>
+<!-- ================= APPOINTMENT SECTION ================= -->
+<section id="appointment" class="section fade-in">
+    <h2 class="section-title">Book Appointment</h2>
+    <form class="appointment-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <select required>
+            <option value="">Select Department</option>
+            <option>Cardiology</option>
+            <option>Dentistry</option>
+            <option>General Medicine</option>
+        </select>
+        <input type="date" required>
+        <textarea placeholder="Message (optional)"></textarea>
+        <button class="btn-submit">Submit</button>
+    </form>
+</section>
+
+<!-- ==================== CONTACT SECTION ==================== -->
+<section id="contact" class="section contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <p><i class="fa-solid fa-location-dot"></i> Near Sai Hospital, Karod</p>
+    <p><i class="fa-solid fa-phone"></i> +1 234 567 890</p>
+    <p><i class="fa-solid fa-envelope"></i> info@sanjiviniclinic.com</p>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>Clinic Address</h3>
+            <p>Near Sai Hospitalt<br>Karod, Bhopal</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Working Hours</h3>
+            <p>Mon - Fri: 9:00 AM - 8:00 PM</p>
+            <p>Saturday: 10:00 AM - 6:00 PM</p>
+            <p>Sunday: Closed</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+
+        <div class="footer-box newsletter">
+            <h3>Newsletter</h3>
+            <input type="email" placeholder="Your Email">
+            <button>Subscribe</button>
+        </div>
+    </div>
+
+    <p class="footer-bottom">© 2025 Sanjivini Clinic | All Rights Reserved</p>
+</footer>
+
+<!-- Back To Top Button -->
+<button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
+<!-- ================= BACK TO TOP ================= -->
+<button id="backToTop">⬆</button>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
